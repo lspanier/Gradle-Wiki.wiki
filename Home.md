@@ -1,1 +1,1 @@
-Welcome to the Gradle-Wiki wiki!
+Welcome to the Gradle-Wiki!
