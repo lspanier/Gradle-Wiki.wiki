@@ -1,4 +1,5 @@
-| First Header  | Second Header |
+#  $0 CHANGELOG
+
+| Name  | Email | Notes | Date | 
 | ------------- | ------------- |
-| Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  |
+| Luca Spanier  | lspanier@gradle.com | Creating Document | 01/17/2023 |
