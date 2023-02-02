@@ -14,7 +14,6 @@ Definitions are displayed in alphabetical order.
 | Cost-reasonable | Choose the most economical class option that will allow you to select your seat for the flight and include your luggage while booking. |
 | Cross-departmental Meeting | When at least two people from different teams get together for a multi-day event. The maximum number of attendees is eight (8). |
 | Department | Top level of the organizational unit and superordinate cost center:
-
 Gradle Enterprise,  Gradle Build Tool, Growth Marketing, Sales, etc |
 | Gradle In-Person meetings | |
 | In-Person Onboarding | When a new hire is onboarded in person. The maximum number of attendees is five (5). |
